@@ -1,2 +1,2 @@
-# Rapido
-C Converter
+# Rapitables-CUI
+Units Converter using c programming language
