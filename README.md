@@ -1,2 +1,2 @@
 # Rapitables-CUI
-Units Converter using c programming language
+Units Converter made using c programming language
